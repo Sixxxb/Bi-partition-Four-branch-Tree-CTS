@@ -1,0 +1,5 @@
+pip install numpy==1.19.5 -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip install matplotlib==3.3.4 -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip install shapely -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip install scikit_learn -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip install scipy -i https://pypi.tuna.tsinghua.edu.cn/simple

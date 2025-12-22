@@ -1,0 +1,5 @@
+20240903 initial version
+20241008, adjust report format about max_rc and max_fanout, old checker rename as cts_checker.bak
+20241009, adjust constraints value for testcases, and update testcases with new constraint
+20241105, add timeout for checkformat.py.
+

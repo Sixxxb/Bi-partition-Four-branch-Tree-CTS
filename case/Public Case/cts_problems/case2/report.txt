@@ -1,0 +1,7 @@
+Clock Global Skew: 9256.1808 ps
+Average clock latency: 3048.1198 ps
+Buffer Count: 3075
+Out of Floorplan Inst Number: 0
+Max RC(446.569 ohm*pf): max=BUF1193(93475.59 ohm*pf), total_exceed=75248314.72
+Max Fanout(65): max=BUF2614(75), total_exceed=2215 (3407.69%)
+Overlap Inst Number: 1296, Area: 410799674/2712150000 nm*nm (15.15%)
